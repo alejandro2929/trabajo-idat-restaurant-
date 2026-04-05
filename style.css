@@ -1,0 +1,379 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Roboto', sans-serif;
+}
+
+
+body{
+background:white;
+}
+
+
+.header{
+background:white;
+padding:25px 120px;
+}
+
+
+.contenedor-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+
+.menu a{
+text-decoration:none;
+color:#000;
+margin-left:20px;
+font-weight:500;
+}
+
+
+.btn-restaurant{
+background:#e8505b;
+color:white;
+padding:10px 20px;
+border-radius:10px;
+}
+
+.hero{
+padding:10px 80px 60px 80px;
+}
+
+
+.contenedor-hero{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:60px;
+}
+
+
+.formulario{
+background:#e8505b;
+padding:50px;
+width:480px;
+color:white;
+}
+
+
+.formulario h1{
+font-size:32px;
+line-height:1.4;
+margin-bottom:40px;
+text-align:center;
+}
+
+
+.formulario label{
+display:block;
+margin-bottom:8px;
+margin-top:20px;
+font-size:14px;
+}
+
+
+.formulario input{
+width:100%;
+padding:15px;
+border:none;
+margin-bottom:10px;
+}
+
+
+.formulario button{
+width:100%;
+padding:15px;
+background:#455a64;
+color:white;
+border:none;
+margin-top:25px;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+
+.imagen img{
+width: 420px;
+}
+
+
+
+.funciona{
+background:#e8505b;
+padding:80px 0;
+text-align:center;
+color:white;
+}
+
+.funciona h2{
+font-size:34px;
+margin-bottom:5px;
+}
+
+.subtitulo{
+font-size:14px;
+margin-bottom:60px;
+}
+
+.pasos{
+display:flex;
+justify-content:center;
+gap:120px;
+}
+
+.pasos img{
+width:280px;
+height:auto;
+}
+
+
+.testimoniales{
+    background:#f4f4f4;
+    padding:80px 120px;
+    text-align:center;
+}
+
+.testimoniales h2{
+    font-size:30px;
+    margin-bottom:40px;
+}
+
+.contenedor-testimonios{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+}
+
+
+.card{
+    background:#455a64;
+    color:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:left;
+}
+
+
+.grande{
+    grid-column: span 2;
+}
+
+
+.vertical{
+    grid-row: span 2;
+}
+
+
+.header-card{
+    display:flex;
+    align-items:center;
+    margin-bottom:10px;
+}
+
+.header-card img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    margin-right:10px;
+}
+
+.header-card h3{
+    font-size:14px;
+    margin:0;
+}
+
+
+.stars{
+    color:gold;
+    font-size:14px;
+}
+
+
+.card p{
+    font-size:13px;
+    line-height:1.4;
+}
+
+
+
+
+
+
+.restaurantes{
+    background:#e5e5e5;
+    padding:80px 120px;
+    text-align:center;
+}
+
+.restaurantes h2{
+    font-size:28px;
+    margin-bottom:50px;
+    color:#455a64;
+}
+
+.contenedor-restaurantes{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:30px;
+}
+
+.card-restaurante{
+    background:#f7f7f7;
+    border-radius:12px;
+    padding:25px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    text-align:left;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* IMAGEN IZQUIERDA */
+.img-rest{
+    width:80px;
+}
+
+/* TEXTO */
+.info h3{
+    color:#e8505b;
+    margin:5px 0;
+}
+
+.info p{
+    font-size:13px;
+    color:#555;
+}
+
+/* ESTRELLAS */
+.stars{
+    color:gold;
+    font-size:14px;
+}
+
+
+
+
+
+
+
+
+.ganar{
+    background:white;
+    padding:80px 120px;
+    text-align:center;
+}
+
+.ganar h2{
+    font-size:30px;
+    margin-bottom:50px;
+    color:#455a64;
+}
+
+.contenedor-ganar{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:60px;
+}
+
+/* imagen */
+.imagen-ganar img{
+    width:500px;
+    border-radius:10px;
+}
+
+/* texto */
+.texto-ganar{
+    max-width:500px;
+    text-align:left;
+}
+
+.texto-ganar p{
+    margin-bottom:20px;
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* botón */
+.texto-ganar button{
+    background:#e8505b;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    font-size:14px;
+    cursor:pointer;
+}
+
+
+
+
+
+
+
+.footer{
+    background:#455a64;
+    color:white;
+    padding:70px 120px;
+}
+
+.contenedor-footer{
+    display:flex;
+    justify-content:space-between;
+    gap:60px;
+}
+
+/* columnas */
+.columna{
+    flex:1;
+}
+
+.columna h3{
+    margin-bottom:20px;
+    font-size:22px;
+}
+
+/* texto */
+.columna p{
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* navegación */
+.columna ul{
+    list-style:none;
+    padding:0;
+}
+
+.columna ul li{
+    margin-bottom:10px;
+}
+
+.columna ul a{
+    text-decoration:none;
+    color:white;
+    font-size:14px;
+}
+
+
+
+
+
+
+
+.copy{
+    background:#e8505b;
+    text-align:center;
+    padding:15px;
+}
+
+.copy p{
+    color:white;
+    font-size:14px;
+}
